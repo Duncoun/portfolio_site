@@ -184,63 +184,7 @@ const PROJECTS = {
       duration: "1:38",
       date: "2024-05-30",
       youtube: "iCw_V1B6_9Y"
-    },
-    {
-      name: "vietnam_26.mp4",
-      client: "Personal project",
-      role: "Videographer",
-      duration: "5:26",
-      date: "2026-09-06",
-      youtube: "m-D5Jbm9DU0"
-    },
-    {
-      name: "arc_audenge.mp4",
-      client: "Spond",
-      role: "Videographer",
-      duration: "1:03",
-      date: "2021-07-31",
-      youtube: "6NpzO0WMK9k"
-    },
-    {
-      name: "canoe_avranches.mp4",
-      client: "Spond",
-      role: "Videographer",
-      duration: "1:08",
-      date: "2023-09-22",
-      youtube: "_RYl6QO0i1Q"
-    },
-    {
-      name: "rameur_mulhouse.mp4",
-      client: "Spond",
-      role: "Videographer",
-      duration: "1:02",
-      date: "2022-08-08",
-      youtube: "fD_L_0D7JNY"
-    },
-    {
-      name: "rugby_mions.mp4",
-      client: "Spond",
-      role: "Videographer",
-      duration: "0:56",
-      date: "2021-12-11",
-      youtube: "j7xz6FLtZtQ"
-    },
-    {
-      name: "mix_with_the_masters_nkf.mp4",
-      client: "Rue_Boyer",
-      role: "Editor",
-      duration: "0:50",
-      date: "2026-04-08",
-      youtube: "S1dXr3bGL1A"
-    },
-    {
-      name: "boldor.mp4",
-      client: "personal project",
-      role: "Videographer",
-      duration: "0:46",
-      date: "2026-12-22",
-      youtube: "-z-sKSC_KxI"
-    }, 
+    }
   ],
 
   photography: [
